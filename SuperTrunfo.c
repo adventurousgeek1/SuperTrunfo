@@ -55,4 +55,6 @@ int main() {
     printf("PIB per Capita: %.2f R$\n", pibPerCapita);
 
     return 0;
+
+   //let so atualização
 }
